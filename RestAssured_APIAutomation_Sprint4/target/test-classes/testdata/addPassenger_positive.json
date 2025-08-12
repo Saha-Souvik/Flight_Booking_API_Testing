@@ -1,0 +1,19 @@
+{
+  "user1": {
+    "passengerId": "13",
+    "passengerName": "Souvik Saha",
+    "passengerMobile": "9876502234",
+    "passengerGender": "Male",
+    "passengerAadhaarNumber": "322345123243",
+    "passengerAddress": "Kolkata"
+  },
+  "user2": {
+    "passengerId": "9",
+    "passengerName": "Matilda",
+    "passengerMobile": "9876501243",
+    "passengerGender": "Female",
+    "passengerAadhaarNumber": "789456789012",
+    "passengerAddress": "Pune"
+  },
+  "expectedStatus": 200
+}

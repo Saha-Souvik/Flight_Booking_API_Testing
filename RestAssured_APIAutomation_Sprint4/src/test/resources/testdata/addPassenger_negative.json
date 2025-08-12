@@ -1,0 +1,11 @@
+{
+  "user": {
+    "passengerId": "",
+    "passengerName": "",
+    "passengerMobile": "xyz",
+    "passengerGender": "Unknown",
+    "passengerAadhaarNumber": "wrong",
+    "passengerAddress": ""
+  },
+  "expectedStatus": 400
+}
