@@ -1,4 +1,4 @@
-# 🚀RestAssured API Automation
+# ✈️RestAssured API Automation
 
 ## Overview
 
